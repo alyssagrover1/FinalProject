@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <!--
+    New Perspectives on HTML5 and CSS3, 7th Edition
+    
+    
+    Starting Page sample for final project - for educational purposes, all content is fictional 
+    Author: Alyssa Grover
+	Term and Year: Fall 2026
+
+    Filename: index.html
+   -->
+     <meta name="keywords" content="Luna, Beauty, Makeup, Nebraska" />
+   <title>Luna Beauty</title>
+   <link href="css/base.css" rel="stylesheet" />
+   <link href="css/layout.css" rel="stylesheet" />
+	<link href="css/forms.css" rel="stylesheet" />
+  
+</head>
+
+<body>
+   <header>
+      <a href="index.html"><img src="images/lunabeautylogo.png" alt="Luna Beauty Logo"/></a>
+      <nav>
+         <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="contactus.html">Contact Us</a></li>
+            <li><a href="#">Reviews</a></li>
+         </ul>
+      </nav>
+   </header>
+   <article>
+
+
+
+      <h1>Contact Us</h1>
+<form id="survey" action="https://www.example.com/Lunabeauty/survey" method="post">
+	<fieldset id="custInfo">
+		<legend>Customer Information</legend>
+
+	<label for="fname">Name:</label><br>
+	<input type="text" id=fname" name="fname" placeholder="First and Last Name"><br>
+
+	<label for="street">Street Address:</label><br>
+	<input type="text" id=street" name="street"><br>
+
+	<label for="city">City:</label><br>
+	<input type="text" id=city" name="city" placeholder="Nebraska City"><br>
+
+	<label for="state">State:</label><br>
+	<input type="text" id=state" name="state" placeholder="NE"><br>
+
+	<label for="zip">Postal Code:</label><br>
+	<input type="text" id=zip" name="zip" placeholder="nnnnn (-nnnn)"><br>
+
+	<label for="phone">Phone Number:</label><br>
+	<input type="text" id=phone" name="phone" placeholder="(nnn) nnn-nnnn"><br>
+
+	<label for="mail">E-mail:</label><br>
+	<input type="text" id=mail" name="mail"><br>
+
+	<p><input type="checkbox" id="E-mail" name="E-mail" value"E-mail">
+	<label for"E-mail"> Add me to your mailing list for great coupons!<br></p>
+	</fieldset>
+
+	<fieldset id="expInfo">
+	<legend>Share Your Experiences at Luna Beauty</legend>
+	
+	<label for="visit">Date of Appointment</label><br>
+	<input name="visitDate" id="visit" type="date" /><br>
+
+	<label for="order">Service Type</label><br>
+		<select name="orderType" id="order"><br>
+			<option value="order1">Bridal</option>
+			<option value="order2">Prom/Formal</option>
+			<option value="order3" selected>Birthday</option>
+			<option value="order4">Senior Photos</option>
+			<option value="order5">Halloween</option>
+			<option value="order6">Editorial</option>
+			<option value="order7">Special Effects</option>
+			<option value="order8">Other</option>
+		</select><br>
+	
+	<label for="commBox">Tell us more about your experience!</label><br>
+	<textarea name="custExp" id="commBox"></textarea><br>
+
+	<input type="submit" value="Submit My Survey" />
+	<input type="reset" value="Cancel" />
+	</fieldset>
+	
+</form>
+	
+   </article>
+   <footer>
+      <p>E-mail: <a href="mailto:lunabeautyco@gmail.com">lunabeautyco@gmail.com</a> Phone: <a href="tel:+9713864041">(971) 907-1459</a>  Instagram <a href="https://www.instagram.com/"> <img src="images/instagram.jpg" alt="Instagram Logo" /></a> Tiktok <a href="https://www.tiktok.com/"> <img src="images/tiktok.png" alt="Tiktok Logo" /></a></p> </footer>
+</body>
+</html>

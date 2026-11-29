@@ -34,7 +34,7 @@ html {
 }
 html, button, input, select, textarea {
 	font-family: serif;
-	color: Dimgray;
+	color: dimgrey;
 }
 body {
 	margin: 0;
@@ -238,3 +238,20 @@ table {
 td, th {
 	vertical-align: top;
 }
+
+table {
+  font-family: arial, sans-serif;
+  border-collapse: collapse;
+  width: 100%;
+}
+
+td, th {
+  border: 1px solid #dddddd;
+  text-align: left;
+  padding: 8px;
+}
+
+tr:nth-child(even) {
+  background-color: #dddddd;
+}
+
